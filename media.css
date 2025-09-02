@@ -1,0 +1,115 @@
+@media (max-width: 576px) {
+
+
+    .navbar {
+        background-color: black !important;
+    }
+
+    .home-text h1 {
+        font-size: 35px;
+        line-height: 50px;
+    }
+
+    .home {
+        background-position: center center;
+    }
+
+    .home-text {
+        padding: 300px;
+        width: 140% !important;
+
+    }
+
+    .navbar {
+        background-color: transparent !important;
+    }
+
+    ul {
+        background-color: white;
+    }
+
+    .footer .form-control {
+        width: 80% !important;
+        position: static !important;
+    }
+
+    .footer button {
+        display: block;
+    }
+
+    .fotera a {
+        width: 45px;
+        height: 45px;
+        line-height: 45px;
+    }
+
+    .btnn {
+        left: 1%;
+        margin-bottom: 5px;
+    }
+
+    .cont {
+        flex-direction: column;
+    }
+}
+
+/* ========= Medium Devices (Tablets) ========= */
+@media (min-width: 577px) and (max-width: 768px) {
+    .home-text {
+        padding: 350px;
+        width: 140% !important;
+
+    }
+
+    .home {
+        background-position: center center;
+    }
+
+    .footer .form-control {
+        width: 50% !important;
+    }
+
+
+}
+
+/* ========= Large Devices (Laptops / Desktops) ========= */
+@media (min-width: 769px) and (max-width: 1200px) {
+    .home-text h1 {
+        font-size: 40px;
+        line-height: 60px;
+    }
+
+    .home {
+        background-position: center center;
+    }
+
+    .home-text {
+        padding: 420px;
+        width: 140% !important;
+
+    }
+
+    .btnn {
+        left: 16%;
+    }
+
+    input {
+        width: 50% !important;
+    }
+
+    .navbar-toggler {
+        display: none;
+    }
+
+    .navbar-collapse {
+        display: flex !important;
+        flex-basis: auto;
+    }
+
+    .navbar-nav {
+        display: flex;
+        flex-direction: row !important;
+
+    }
+
+}
